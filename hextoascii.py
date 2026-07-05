@@ -133,7 +133,6 @@ class CzConverterApp:
         self.root.clipboard_append(result)
         self.root.update() 
 
-        # Сообщение об успехе
         status_msg = f"Успешно! Скопировано в буфер обмена. (Удалено мусора и пробелов: {removed_count} шт.)"
         self.lbl_status.config(text=status_msg, foreground="#27ae60")
 
